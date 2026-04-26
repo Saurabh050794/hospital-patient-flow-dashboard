@@ -17,7 +17,7 @@ This dashboard helps hospital administrators and analysts monitor:
 ## 📊 Dashboard Pages
 
 ### 1️⃣ Hospital Summary
-![Hospital Summary](screenshots/hospital_summary.png)
+![Hospital Summary](hospital_summary.png)
 
 > **KPIs:** Total Admissions · Total Discharges · Avg Length of Stay  
 > **Visuals:** Admission Type Split (Donut) · Admissions Trend (Line Chart) · Dept wise Admissions (Bar) · Department Details (Table) · Date Range Slicer
@@ -25,7 +25,7 @@ This dashboard helps hospital administrators and analysts monitor:
 ---
 
 ### 2️⃣ Bed Management
-![Bed Management](screenshots/bed_management.png)
+![Bed Management](bed_management.png)
 
 > **KPIs:** Available Beds · Total Admissions  
 > **Visuals:** Ward wise Bed Summary (Table) · Ward Type Split (Donut) · Load vs Capacity (Combo Chart) · Ward Slicer
@@ -33,7 +33,7 @@ This dashboard helps hospital administrators and analysts monitor:
 ---
 
 ### 3️⃣ Patient Demographics
-![Patient Demographics](screenshots/patient_demographics.png)
+![Patient Demographics](patient_demographics.png)
 
 > **KPIs:** Avg Patient Age · Unique Patients  
 > **Visuals:** Blood Group Distribution (Column) · Gender Distribution (Donut) · Age Group (Column) · Top Cities (Bar) · Gender Slicer
@@ -41,7 +41,7 @@ This dashboard helps hospital administrators and analysts monitor:
 ---
 
 ### 4️⃣ Department Flow
-![Department Flow](screenshots/department_flow.png)
+![Department Flow](department_flow.png)
 
 > **KPIs:** Total Discharges · Avg Length of Stay · Total Admissions  
 > **Visuals:** Type wise Breakdown (Stacked Bar) · Department Detail (Table) · Dept wise Admissions (Bar) · Avg LOS by Dept (Bar) · Department Slicer
